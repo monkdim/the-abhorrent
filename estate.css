@@ -1,0 +1,42 @@
+*{box-sizing:border-box}
+body{background:#0c0a0b;color:#f7ead8;margin:0;font:17px/1.55 system-ui,sans-serif}
+a{color:inherit;text-decoration:none}a:hover{color:#ffba9a}a:focus-visible,summary:focus-visible{outline:3px solid #ffcdb3;outline-offset:5px}
+header,nav,.brand{display:flex;align-items:center;gap:clamp(12px,3vw,55px)}
+header{position:absolute;z-index:2;justify-content:space-between;top:0;left:6%;width:88%;padding:22px 0;border-bottom:1px solid #f9d5a933}
+header,.label,small,.cta,summary{font:bold 12px/1.5 system-ui;letter-spacing:.16em;text-transform:uppercase}
+.brand{gap:14px}.brand img{width:38px}.label,small{color:#d9aa84}
+main{min-height:clamp(730px,94svh,1150px);display:grid;align-items:center;position:relative;background:linear-gradient(0deg,#0c0a0b,transparent 20%),linear-gradient(90deg,#080908 0%,#050606cc 31%,#0001 65%),url(BellHouse.png) 70% 43% / cover}
+.intro{margin:106px 0 60px 8vw;max-width:min(530px,45vw)}
+h1{margin:0 0 24px}h1 img{width:108%;margin-left:-5%;display:block}
+h2,h3,blockquote{font:normal clamp(30px,3.2vw,54px)/1.16 Georgia,serif;margin:.38em 0}
+blockquote{font-style:italic;font-size:clamp(26px,2.65vw,45px);text-wrap:balance;margin:.5em 0}
+p{max-width:57ch;color:#d5c7bd;margin:15px 0 24px}
+.cta{display:inline-block;background:#831720 url(BloodBrush.png) center/115% 142%;padding:17px 24px;border:1px solid #ba3e3890;box-shadow:0 0 35px #9e020329}
+.cta:hover{border-color:#ffb895;color:white}
+section{padding:62px 0;width:min(84%,1160px);margin:auto;border-top:1px solid #9c725966}
+.columns{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;padding:28px 0 6px}h3{font-size:28px}
+details{max-width:730px;border-left:2px solid #932122;padding:12px 20px 14px;background:#1b1516}summary{cursor:pointer;color:#ebc5a4}li{margin:.6em 0}ol{padding-left:22px}
+footer{color:#d0aea4;text-align:center;font:13px/1.6 system-ui;padding:24px 7vw;background:#211417}
+@media(max-width:800px){
+header{flex-wrap:wrap;gap:12px;justify-content:center}header,.label,summary{font-size:11px}nav{gap:22px}
+main{background:linear-gradient(0deg,#0c0a0b 12%,#060708ed 40%,transparent 78%,#06090bda),url(BellHouse.png) 91% 0 / auto 65% no-repeat}
+.intro{margin:clamp(275px,42svh,440px) 8vw 50px;max-width:84vw}h1 img{max-width:500px}
+.columns{grid-template-columns:1fr;gap:10px}section{padding:38px 0}p{font-size:16px}
+}
+@media(max-width:370px){.cta{padding:15px 12px;letter-spacing:.09em;font-size:11px}summary{font-size:10px;letter-spacing:.09em}}
+
+html{color-scheme:dark}
+nav a[aria-current]{color:#ffc299;border-bottom:1px solid #a34232;padding-bottom:4px}
+body.inner{background:linear-gradient(90deg,#0c0a0b 8%,#0c0a0bed 48%,#0c0a0b82),linear-gradient(0deg,#0c0a0b,transparent 74%),url(BellHouse.png) 80% top / cover fixed;min-height:100vh}
+.inner main{display:block;min-height:86vh;background:none;padding:clamp(150px,19vh,230px) 8% 70px;width:100%}
+.inner h1{font:normal clamp(40px,5vw,88px)/1.03 Georgia,serif;margin:18px 0 28px;max-width:880px;text-wrap:balance}
+.inner p{max-width:58ch}.inner .columns{max-width:1210px}
+.jump{display:inline-block;color:#efc39c;border-bottom:1px solid #98594a;padding:0 0 3px;font:600 15px/1.5 system-ui}
+nav a,.cta,.jump{transition:color .18s,border-color .18s}
+.actions{display:flex;gap:26px;align-items:center;flex-wrap:wrap;margin:26px 0}
+.hint{font-size:14px;color:#c0b4ab}
+article{border-top:1px solid #916654;padding-top:20px}
+article li{color:#ded0c3;margin:1em 0}ul{padding-left:20px}
+li::marker{color:#d67a66}
+footer{background:#140f10}footer a{color:#f4d3ac}
+@media(max-width:800px){.inner main{padding-top:159px}.inner .columns{gap:30px}.inner h1{font-size:40px}.cta{letter-spacing:.095em}nav{gap:16px}.actions{gap:18px}body.inner{background-attachment:scroll}section{padding:42px 0}.columns{gap:20px}}
